@@ -11,7 +11,9 @@
   "scripts": {
     "clean": "rimraf dist build",
     "lint": "ts-standard | snazzy",
-    "build": "npm run clean && rspack build"
+    "build": "npm run clean && rspack build",
+    "dev": "turbowatch",
+    "test": "vitest run"
   },
   "keywords": [
     "AWS",
@@ -31,7 +33,9 @@
     "ts-loader": "9.5.2",
     "ts-node": "10.9.2",
     "ts-standard": "12.0.2",
-    "typescript": "5.5.4"
+    "turbowatch": "^2.30.0",
+    "typescript": "5.5.4",
+    "vitest": "^1.6.1"
   },
   "dependencies": {
     "@aws-sdk/client-batch": "3.726.1",
